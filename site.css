@@ -9,4 +9,6 @@ article{margin:24px 0}ul{list-style:none;padding:0}li{margin-bottom:10px}
 li a{display:block;text-decoration:none}li small{display:block;font-weight:400}
 img{display:block;width:205px;max-width:100%;margin:auto}input{width:100%;padding:14px;
 font:inherit;border:1px solid #8ca99a;border-radius:12px}footer{font-size:14px;margin:24px 0}
+#stock{margin-bottom:26px}#stock input,#stock button{width:58px;padding:8px;text-align:center;font:inherit;border:1px solid #8ca99a;border-radius:10px;background:white}
+#stock div{margin:12px 0}#stock a{display:block;margin-top:14px;text-align:center;background:#175a40;color:white;padding:12px;border-radius:10px;text-decoration:none}
 .qr{text-align:center}strong{display:block}p{overflow-wrap:anywhere}
